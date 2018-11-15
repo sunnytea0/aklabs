@@ -8,4 +8,5 @@ class Calculator
         int Sub (int, int);
 };
 
+
 #endif//CALCULATOR_H
